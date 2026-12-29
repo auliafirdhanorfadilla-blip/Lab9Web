@@ -16,19 +16,19 @@ Materi yang dipelajari meliputi penggunaan include, require, require_once, pembu
 
 ## 🎯 Tujuan Praktikum
 
-Memahami konsep dan manfaat modularisasi program.
+- Memahami konsep dan manfaat modularisasi program.
 
-Mempelajari penggunaan include dan require.
+- Mempelajari penggunaan include dan require.
 
-Membuat template header dan footer yang dapat digunakan bersama.
+- Membuat template header dan footer yang dapat digunakan bersama.
 
-Membuat function PHP dengan parameter dan return.
+- Membuat function PHP dengan parameter dan return.
 
-Menyusun struktur direktori aplikasi secara modular.
+- Menyusun struktur direktori aplikasi secara modular.
 
-Menerapkan routing berdasarkan parameter URL.
+- Menerapkan routing berdasarkan parameter URL.
 
-Mengintegrasikan modularisasi ke aplikasi CRUD.
+- Mengintegrasikan modularisasi ke aplikasi CRUD.
 
 
 
