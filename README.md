@@ -4,7 +4,8 @@ PRAKTIKUM 9 – PHP MODULAR
 
 Modularisasi Program, Function, Template, dan Routing
 
-📌 Deskripsi Project
+
+## 📌 Deskripsi Project
 
 Praktikum 9 membahas penerapan PHP Modular, yaitu teknik membagi program menjadi beberapa file berdasarkan fungsi dan tanggung jawab masing-masing.
 
@@ -12,7 +13,8 @@ Pada praktikum ini, aplikasi PHP dikembangkan menggunakan konsep modularisasi ag
 
 Materi yang dipelajari meliputi penggunaan include, require, require_once, pembuatan template halaman, function PHP, pengaturan struktur direktori, serta routing menggunakan parameter URL.
 
-🎯 Tujuan Praktikum
+
+## 🎯 Tujuan Praktikum
 
 Memahami konsep dan manfaat modularisasi program.
 
@@ -29,7 +31,8 @@ Menerapkan routing berdasarkan parameter URL.
 Mengintegrasikan modularisasi ke aplikasi CRUD.
 
 
-🛠️ Teknologi dan Perangkat
+
+## 🛠️ Teknologi dan Perangkat
 
 PHP --> Bahasa pemrograman server-side
 
@@ -42,6 +45,20 @@ XAMPP --> Web server lokal
 Apache --> Menjalankan aplikasi PHP
 
 MySQL --> Database aplikasi
+
+## Daftar Routing
+- dashboard
+- user/list
+- user/add
+- user/edit
+- user/delete
+
+
+## Kesimpulan
+Praktikum ini mempelajari cara
+membuat aplikasi PHP modular agar
+kode lebih terstruktur dan mudah
+dikembangkan.
 
 Visual Studio Code --> Code editor
 
