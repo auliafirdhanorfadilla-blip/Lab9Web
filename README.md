@@ -53,16 +53,24 @@ MySQL --> Database aplikasi
 - user/edit
 - user/delete
 
+
 ## Halaman Dashboard
+
 ![Gambar 1](ss/ss1.png)
 
+
 ## Halaman Tambah Pengguna
+
 ![Gambar 2](ss/ss2.png)
 
+
 ## Halaman Data Pengguna
+
 ![Gambar 3](ss/ss3.png)
 
+
 ## Kesimpulan
+
 Praktikum ini mempelajari cara
 membuat aplikasi PHP modular agar
 kode lebih terstruktur dan mudah
